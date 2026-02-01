@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign IN Page</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #f3f0ff;
+    flex-wrap: wrap; 
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #5b4b8a;
+  }
+
+  .nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+
+  .nav a:hover { color: #5b4b8a; }
+
+  .auth { display: flex; align-items: center; }
+
+  .auth a {
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .login { color: #5b4b8a; }
+
+  .signup {
+    background-color: #5b4b8a;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+  }
+
+  .sign {
+    max-width: 400px;
+    margin: 60px auto; 
+    padding: 30px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .sign label {
+    display: flex;
+    flex-direction: column;
+    color: #5b4b8a;
+    font-weight: bold;
+    font-size: 14px;
+    gap: 8px;
+  }
+
+  .sign input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px; 
+    outline-color: #5b4b8a;
+  }
+
+  .sign button {
+    background-color: #5b4b8a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  .sign button:hover {
+    background-color: #4a3c73;
+  }
+
+
+  .footer {
+    background-color: #f3f0ff;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 60px;
+  }
+
+
+  @media (max-width: 768px) {
+    .header {
+      flex-direction: column;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .nav { margin: 10px 0; }
+
+    .sign {
+      margin: 30px 20px;
+      padding: 20px;
+    }
+
+    .footer-links a {
+      display: inline-block;
+      margin: 10px;
+    }
+  }
+</style>
+</head>
+<body>
+    <header class="header">
+  <div class="logo">MySite</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="book.html">Booking</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div class="auth">
+    <a href="log.html" class="login">Login</a>
+    <a href="sign.html" class="signup">Sign Up</a>
+  </div>
+</header>
+
+
+<div class="sign">
+  <label for="">Name: <input type="text" id="name"></label>
+  <label for="">Email: <input type="email" id="email"></label>
+  <label for="">Password: <input type="password" id="pass"></label>
+  <button onclick="sign()">Sign In</button>
+</div>
+
+<footer class="footer">
+  <p>© 2026 Patient Booking. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="log.html">Login</a>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>

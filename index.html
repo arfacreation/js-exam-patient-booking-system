@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #f3f0ff;
+    flex-wrap: wrap; 
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #5b4b8a;
+  }
+
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav a {
+    margin: 5px 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+
+  .nav a:hover {
+    color: #5b4b8a;
+  }
+
+  .auth {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .auth a {
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .signup {
+    background-color: #5b4b8a;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    display: inline-block;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #d0c0f7;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+    color: #5b4b8a;
+    margin-bottom: 15px;
+  }
+
+  .hero p {
+    font-size: 16px;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto 25px;
+    line-height: 1.6;
+  }
+
+  .hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #5b4b8a;
+    color: white;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-weight: 500;
+  }
+
+
+  .footer {
+    background-color: #f3f0ff;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 60px;
+  }
+
+  
+  @media (max-width: 768px) {
+    .header {
+      flex-direction: column; 
+      padding: 20px;
+    }
+
+    .nav {
+      order: 2; 
+      margin: 10px 0;
+    }
+
+    .auth {
+      order: 3; 
+    }
+
+    .hero h1 {
+      font-size: 28px;
+    }
+
+    .hero {
+      padding: 50px 20px;
+    }
+    
+    .footer-links a {
+      display: block; 
+      margin: 10px 0;
+    }
+  }
+</style>
+   
+</head>
+<body>
+    <header class="header">
+  <div class="logo">MySite</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="book.html">Booking</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div class="auth">
+    <a href="log.html" class="signup">Login</a>
+    <a href="sign.html" class="signup">Sign Up</a>
+    <a href="index.html" class="signup" onclick="out()">Log Out </a>
+  </div>
+</header>
+<section class="hero">
+  <h1>Patient Booking</h1>
+  <p>
+    Book your appointments easily and quickly.  
+    We provide a smooth and secure booking experience for every patient.
+  </p>
+  <a href="#" class="hero-btn">Go to About Page</a>
+</section>
+<footer class="footer">
+  <p>© 2026 Patient Booking. All rights reserved.</p>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="book.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="log.html">Login</a>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>

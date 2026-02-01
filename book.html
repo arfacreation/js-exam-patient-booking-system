@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Page</title>
+  <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background-color: #faf8ff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #f3f0ff;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #5b4b8a;
+  }
+
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav a {
+    margin: 5px 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+
+  .auth {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .auth a {
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .login { color: #5b4b8a; }
+
+  .signup {
+    background-color: #5b4b8a;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+  }
+
+  
+  .form {
+    width: 90%; 
+    max-width: 450px;
+    margin: 60px auto; 
+    background-color: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(91, 75, 138, 0.15);
+    flex: 1; 
+  }
+
+  .form label {
+    display: block;
+    font-size: 14px;
+    color: #5b4b8a;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+
+  .form input,
+  .form select {
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px; 
+    outline-color: #5b4b8a;
+  }
+
+
+  .date-time-wrapper {
+    display: flex;
+    gap: 10px;
+  }
+
+  .date-time-wrapper input {
+    flex: 1;
+  }
+
+  .form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #5b4b8a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s;
+  }
+
+  .form button:hover {
+    background-color: #4a3d74;
+  }
+
+
+  .footer {
+    background-color: #f3f0ff;
+    text-align: center;
+    padding: 25px 15px;
+  }
+
+
+  @media (max-width: 768px) {
+    .header {
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .form {
+      padding: 20px;
+      margin: 30px auto;
+    }
+
+   
+    @media (max-width: 400px) {
+      .date-time-wrapper {
+        flex-direction: column;
+      }
+    }
+  }
+</style>
+</head>
+<body>
+    <header class="header">
+  <div class="logo">MySite</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="book.html">Booking</a>
+    <a href="about.html">About</a>
+     <a href="appointments.html">About</a>
+  </nav>
+  <div class="auth">
+    <a href="log.html" class="login">Login</a>
+    <a href="sign.html" class="signup">Sign Up</a>
+    <a href="book.html" class="signup" onclick="out()">Log Out </a>
+  </div>
+</header>
+<br><br>
+<br><br><br><br><br><br><br><br>
+
+<div class="form">
+<label for="">Name: <input type="text" id="pname"></label><br><br>
+<label for="">Age: <input type="text" id="page"></label><br><br>
+<label for="">Problem: <input type="text" id="problem"></label><br><br>
+<label for="">Date&Time: <input type="date" name="" id="date"> <input type="time" id="time"></label><br><br>
+<label for="">Select Docator:
+  <select name="" id="doctor">
+    <option value="driqbal">Dr Iqbal</option>
+    <option value="drali">Dr ali</option>
+    <option value="drariba">Dr ariba</option>
+  </select>
+</label>
+<br><br><br>
+<button onclick="get()">Get appointment</button>
+</div>
+
+<footer class="footer">
+  <p>© 2026 Patient Booking. All rights reserved.</p>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="book.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="log.html">Login</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>

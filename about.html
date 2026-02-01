@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page</title>
+    <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #faf8ff;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #f3f0ff;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #5b4b8a;
+  }
+
+  .nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+
+  .auth a {
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .signup {
+    background-color: #5b4b8a;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+  }
+
+ 
+  .about {
+    flex: 1; 
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 40px auto; 
+    text-align: center;
+    background-color: #a58bf3;
+    border-radius: 15px;
+    color: white; 
+  }
+
+  .about h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  .about p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #f3f0ff; 
+  }
+
+
+  .footer {
+    background-color: #b8a7ff; 
+    text-align: center;
+    padding: 30px 15px;
+  }
+
+  .footer p {
+    color: #5b4b8a;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .footer-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+  }
+
+
+  @media (max-width: 768px) {
+    .header {
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .nav {
+      margin: 15px 0;
+    }
+
+    .about {
+      margin: 20px; 
+      padding: 40px 15px;
+    }
+
+    .about h1 {
+      font-size: 28px;
+    }
+  }
+</style>
+</head>
+<body>
+    
+<header class="header">
+  <div class="logo">MySite</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div class="auth">
+    <a href="log.html" class="login">Login</a>
+    <a href="sign.html" class="signup">Sign Up</a>
+  </div>
+</header>
+<section class="about">
+  <h1>About Patient Booking</h1>
+
+  <p>
+    Patient Booking is a simple and reliable platform designed to help patients
+    book appointments quickly and without stress. Our goal is to save time and
+    make healthcare access easier for everyone.
+  </p>
+
+  <p>
+    We focus on user-friendly design, secure data handling, and fast booking
+    processes. Whether you are booking your first appointment or managing
+    regular visits, our system is built to support you.
+  </p>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Patient Booking. All rights reserved.</p>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="book.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="log.html">Login</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>

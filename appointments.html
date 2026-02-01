@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My appointments </title>
+    <style>
+ 
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background-color: #faf8ff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #f3f0ff;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #5b4b8a;
+  }
+
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav a {
+    margin: 5px 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+
+  .nav a:hover { color: #5b4b8a; }
+
+  .auth {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .auth a {
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .login { color: #5b4b8a; margin-right: 10px; }
+
+  .signup {
+    background-color: #5b4b8a;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+  }
+
+ 
+  .fetch-btn {
+    display: block;
+    margin: 60px auto 30px; 
+    padding: 12px 30px;
+    background-color: #5b4b8a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+
+  .fetch-btn:hover {
+    background-color: #4a3d74;
+    transform: scale(1.05);
+  }
+
+  
+  #show {
+    flex: 1;
+    max-width: 1100px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+    display: grid;
+   
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  }
+
+  
+  #show > div {
+    background-color: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(91, 75, 138, 0.1);
+    border-left: 6px solid #5b4b8a;
+    transition: transform 0.3s ease;
+  }
+
+  #show > div:hover {
+    transform: translateY(-5px);
+  }
+
+  #show h3 {
+    color: #5b4b8a;
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+  #show p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+
+  .footer {
+    background-color: #f3f0ff;
+    text-align: center;
+    padding: 30px 15px;
+  }
+
+  
+  @media (max-width: 768px) {
+    .header {
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .nav { margin: 10px 0; }
+
+    #show {
+      grid-template-columns: 1fr; 
+    }
+  }
+</style>
+</head>
+<body>
+    
+<header class="header">
+  <div class="logo">MySite</div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="book.html">Booking</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div class="auth">
+    <a href="log.html" class="login">Login</a>
+    <a href="sign.html" class="signup">Sign Up</a>
+    <a href="app.html" class="signup" onclick="out()">Log Out </a>
+  </div>
+</header>
+<br><br><br><br>
+<button onclick="fetc()" class="fetch-btn">Fetch</button>
+
+<br><br><br>
+<div id="show"></div>
+
+<footer class="footer">
+  <p>© 2026 Patient Booking. All rights reserved.</p>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="book.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="log.html">Login</a>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>
